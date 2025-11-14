@@ -1,0 +1,32 @@
+name: pa_plotting
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+
+  - python=3.11
+  - numpy>=1.24
+  - pandas>=2.0
+  - scipy>=1.11
+  
+
+  - matplotlib>=3.7
+  - seaborn>=0.12
+  
+
+  - geopandas>=0.13
+  - rasterio>=1.3
+  - cartopy>=0.22
+  - shapely>=2.0
+  - pyproj>=3.5
+  
+
+  - tqdm
+  - ipython
+  - jupyter
+  
+
+  - pip
+  - pip:
+    - ridgeplot>=0.1.25
+    - ultraplot>=0.1.0
