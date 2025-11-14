@@ -69,7 +69,7 @@ For each scenario, the code:
 - Topography (elevation, slope)
 - Accessibility layer
 
-See the Zenodo repository  for detailed data descriptions and access to full dataset.
+See the Zenodo repository https://doi.org/10.5281/zenodo.17610642 for detailed data descriptions and access to full dataset.
 
 ## Configuration
 
